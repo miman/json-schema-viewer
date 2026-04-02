@@ -1,6 +1,6 @@
 # JSON Schema Viewer VS Code plugin
 
-A VS Code extension to visualize JSON Schema files in an interactive, expandable tree view very similar to the "OpenApi Editor".
+A VS Code extension to visualize JSON Schema & JSON files in an interactive, expandable tree view very similar to the "OpenApi Editor".
 
 ## Features
 
